@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+
+# Các tệp chỉ mục và lưu trữ của LlamaIndex
+storage/
+.ipynb_checkpoints
+
+# Tệp bí mật (API Keys)
+.env
+
+# File của Streamlit
+.streamlit/
